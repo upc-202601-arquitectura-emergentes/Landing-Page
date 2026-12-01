@@ -1,19 +1,11 @@
-import ImageOne from '../assets/carousel-image-1.png';
-import ImageTwo from '../assets/carousel-image-2.png';
-import ImageThree from '../assets/carousel-image-3.png';
-import ImageFour from '../assets/carousel-image-4.png';
+import mapa from '../assets/app/mapa.jpg';
+import tipos from '../assets/app/tipos.jpg';
+import reportes from '../assets/app/reportes.jpg';
+import asistente from '../assets/app/asistente.jpg';
 
 export const images = [
-    {
-        "image": ImageOne
-    },
-    {
-        "image": ImageTwo
-    },
-    {
-        "image": ImageThree
-    },
-    {
-        "image": ImageFour
-    }
+    { image: mapa, titulo: 'Mapa de reportes' },
+    { image: tipos, titulo: 'Tipo de incidente' },
+    { image: reportes, titulo: 'Reportes aprobados' },
+    { image: asistente, titulo: 'Asistente de seguridad' },
 ]

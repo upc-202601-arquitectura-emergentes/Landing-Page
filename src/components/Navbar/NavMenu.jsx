@@ -1,12 +1,10 @@
-import { Button } from "../Button/Button"
 import { NavLink } from "./NavLink"
-import { Link } from 'react-router-dom';
 
 const links = [
-    { name: 'Home', path: "#" },
-    { name: 'About Us', path: "#about_us" },
-    { name: 'Organizations', path: "#brands-carousel" },
-    { name: 'Testimonials', path: "#testimonials" },
+    { name: 'Inicio', path: "#" },
+    { name: 'Qué hace', path: "#service" },
+    { name: 'La app', path: "#about_us" },
+    { name: 'Contacto', path: "#contact" },
 ]
 
 export const NavMenu = ({ header, nav }) => {
@@ -27,9 +25,7 @@ export const NavMenu = ({ header, nav }) => {
                         />
                     )
                 }
-                <a href="https://pocketguardians-web.netlify.app/" target="_blank">
-  <button>Get Started</button>
-</a>
+                <a href="#demo" className="self-center rounded-full bg-dark-blue text-white px-5 py-2 border border-white">Probar el MVP</a>
 
             </ul>
         </div>

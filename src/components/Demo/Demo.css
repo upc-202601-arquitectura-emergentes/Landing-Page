@@ -1,0 +1,24 @@
+.demo { padding: 4rem 0; background: #fff; }
+.demo .container-section { max-width: 46rem; }
+.demo-nota { text-align: center; color: #475569; margin: 0.75rem 0 1.5rem; }
+.demo-mapa { position: relative; }
+.demo-lienzo { height: 55vh; min-height: 320px; border-radius: 12px; border: 1px solid #cbd5e1; z-index: 0; }
+/* pin fijo en el centro: ahí se ubica el reporte */
+.demo-mira { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -100%); font-size: 2rem; pointer-events: none; z-index: 500; }
+.demo-leyenda { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; margin: 0.5rem 0; font-size: 0.85rem; color: #475569; }
+.demo-leyenda span { width: 0.8rem; height: 0.8rem; border-radius: 50%; margin-left: 0.6rem; }
+.demo-acciones { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 0.75rem 0; }
+.demo-btn { flex: 1 1 9rem; text-align: center; padding: 0.85rem 1rem; border-radius: 999px; font-weight: 600; border: 2px solid #1c597c; color: #1c597c; background: #fff; }
+.demo-btn.principal { background: #1c597c; color: #fff; }
+.demo-btn.sos { background: #d50000; border-color: #d50000; color: #fff; font-weight: 700; }
+.demo-panel { border: 1px solid #cbd5e1; border-radius: 12px; padding: 1rem; margin: 0.75rem 0; background: #f8fafc; }
+.demo-panel-sos { border-color: #d50000; }
+.demo-tipos { display: grid; grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr)); gap: 0.6rem; margin: 0.75rem 0; }
+.demo-tipos button { display: flex; flex-direction: column; align-items: center; gap: 0.25rem; padding: 0.9rem 0.5rem; border-radius: 10px; border: 1px solid #cbd5e1; background: #fff; font-weight: 500; }
+.demo-tipos span { font-size: 1.6rem; }
+.demo-texto { font-size: 0.85rem; margin-top: 0.5rem; word-break: break-word; color: #334155; }
+.demo-aviso { min-height: 1.5rem; font-weight: 500; color: #14532d; }
+.demo-contacto { display: flex; flex-direction: column; gap: 0.35rem; margin-top: 1rem; font-size: 0.9rem; color: #334155; }
+.demo-contacto input { padding: 0.65rem 0.8rem; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 1rem; }
+.demo-enlace { margin-top: 0.75rem; text-decoration: underline; color: #1c597c; font-size: 0.9rem; }
+.demo button:focus-visible, .demo a:focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }

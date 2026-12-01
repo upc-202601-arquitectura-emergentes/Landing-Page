@@ -12,6 +12,7 @@
   },
   "dependencies": {
     "landingpage-pocketguardians": "file:",
+    "leaflet": "^1.9.4",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "react-router-dom": "^6.23.0",

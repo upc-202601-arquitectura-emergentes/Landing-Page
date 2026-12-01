@@ -1,5 +1,8 @@
-export const AboutCard = ({ image }) => {
+export const AboutCard = ({ image, titulo }) => {
     return (
-        <img className='w-full h-full sm:w-10/12 sm:h-10/12 mx-auto' src={ image } />
+        <figure className="flex flex-col gap-2 items-center text-center">
+            <img className="w-full rounded-xl border border-slate-300" src={image} alt={titulo} loading="lazy" />
+            <figcaption className="text-sm text-slate-600">{titulo}</figcaption>
+        </figure>
     )
 }

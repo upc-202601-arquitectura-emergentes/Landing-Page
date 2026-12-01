@@ -1,5 +1,3 @@
-import Logo from '../../assets/big-logo-pocketguardians_darkmode.svg';
-import ubicationLogo from '../../assets/ubication-logo.svg';
 
 
 export const Footer = () => {
@@ -18,7 +16,7 @@ export const Footer = () => {
             </div>
 
             <div className="text-center text-white">
-                <p>©{new Date().getFullYear()} PocketGuardians, All rights reserved.</p>
+                <p>©{new Date().getFullYear()} PocketGuardians · SecureNest · Proyecto académico</p>
             </div>
 
 
